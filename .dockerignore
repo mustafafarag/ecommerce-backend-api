@@ -1,0 +1,10 @@
+.git
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml # keep only ONE lockfile you actually use
+coverage
+dist # include if you build inside container and copy from builder
+.env*
+Dockerfile*
+docker-compose*.yml
