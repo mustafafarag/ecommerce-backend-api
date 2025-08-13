@@ -32,6 +32,16 @@ app.use(morgan("dev"));
 swaggerDocs(app)
 
 
+// Health check endpoint for Docker 
+app.get('/health', (req, res) => {
+    // Send a JSON response with a 200 OK status code
+    res.status(200).json({
+        status: "UP",
+        message: "Application is healthy."
+    });
+});
+
+
 app.use("/api/user", authRouter)
 app.use("/api/product", productRouter); 
 app.use("/api/blog", blogRouter);
