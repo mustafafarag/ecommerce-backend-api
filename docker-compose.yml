@@ -8,8 +8,6 @@ services:
     depends_on:
       - mongo
       - redis
-    volumes:
-      - .:/app
     networks:
       - app-network
 
